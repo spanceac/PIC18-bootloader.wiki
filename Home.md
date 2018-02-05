@@ -9,4 +9,4 @@ The source code from this repo is configured specifically for the PIC18F25K22 de
 
 [[https://github.com/spanceac/PIC18-bootloader/blob/master/images/memory.png]]
 
-[[https://github.com/spanceac/PIC18-bootloader/blob/master/images/code_flow.png|thumb]]
+[[https://github.com/spanceac/PIC18-bootloader/blob/master/images/code_flow.png]]
