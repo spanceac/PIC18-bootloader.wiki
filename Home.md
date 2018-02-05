@@ -7,6 +7,6 @@ The source code from this repo is configured specifically for the PIC18F25K22 de
 
 # Bootloader and user code in flash memory
 
-![](https://github.com/spanceac/PIC18-bootloader/blob/master/images/memory.png)
+[[https://github.com/spanceac/PIC18-bootloader/blob/master/images/memory.png]]
 
-![](https://github.com/spanceac/PIC18-bootloader/blob/master/images/code_flow.png)
+[[https://github.com/spanceac/PIC18-bootloader/blob/master/images/code_flow.png|thumb]]
